@@ -1,0 +1,37 @@
+[
+  {
+    "checkpoint": "02-row-fence",
+    "guide": "open",
+    "faces": 31
+  },
+  {
+    "checkpoint": "04-yard-fence",
+    "guide": "closed",
+    "faces": 104
+  },
+  {
+    "checkpoint": "06-cursor-live-fence",
+    "guide": "open",
+    "faces": 23
+  },
+  {
+    "checkpoint": "06b-grate-fence",
+    "asset": "fence",
+    "faces": 204
+  },
+  {
+    "checkpoint": "08-live-jetty",
+    "asset": "bridge",
+    "faces": 66
+  },
+  {
+    "checkpoint": "10-live-fountain",
+    "asset": "revolve",
+    "faces": 64
+  },
+  {
+    "checkpoint": "12-live-peaks",
+    "asset": "revolve",
+    "count": 3
+  }
+]

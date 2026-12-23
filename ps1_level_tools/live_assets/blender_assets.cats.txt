@@ -1,0 +1,7 @@
+VERSION 1
+
+2f089213-1675-575f-b1e7-1bd8cda0411e:Routes:Routes
+b3ec0604-041c-5044-bb08-85a5cc345e78:Terrain and Entrances:Terrain and Entrances
+e931946c-0b73-5a05-91a6-90657da78c24:Starting Courts:Starting Courts
+3797f83f-8976-5b28-b0a2-cdd5e02ad830:Node Groups:Node Groups
+988aedd6-b533-5416-ae6a-d67c7727e20a:Setpieces:Setpieces

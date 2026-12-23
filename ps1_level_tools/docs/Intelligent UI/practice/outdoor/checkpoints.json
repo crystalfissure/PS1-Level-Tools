@@ -1,0 +1,44 @@
+[
+  {
+    "file": "outdoor-01-outlines.blend",
+    "mode": "OBJECT",
+    "active": "Arrival outline",
+    "next_step": "Both closed Land outlines are selected. Deselect them, then build each outline separately: Arrival outline first, Upper ledge outline second. Build Ground: Spacing 1, Wall Course 1, Level Step 0, Rolling 0, Triangle Faces off. Select the two resulting floor meshes for Live Tunnel between Floors."
+  },
+  {
+    "file": "outdoor-02-ground.blend",
+    "mode": "OBJECT",
+    "active": "Arrival ground",
+    "next_step": "The two floor meshes are selected. Start Here > Live Tunnel between Floors: Opening Width 2.5, Opening Height 3, Bend 2 tiles, Outer Skin on, Skin Thickness 0.5 tile. The tool places a mouth on each floor; the floors stay separate."
+  },
+  {
+    "file": "outdoor-03-cave-guide.blend",
+    "mode": "OBJECT",
+    "active": "Climbing tunnel",
+    "next_step": "The Live Tunnel guide is selected in Object Mode. Tab to shape the middle points of the open spine; leave both end points and the two closed mouth splines alone. Point Width / Height sizes the middle. Outer Skin is on. Return to Object Mode, then Finish > Convert to Mesh Copies. Inspect both mouths at floor level."
+  },
+  {
+    "file": "outdoor-04-finished.blend",
+    "mode": "OBJECT",
+    "active": "Live Tower",
+    "next_step": "The landmark tower is selected. Change its live controls, duplicate it, or Save Selected to My Pieces. Inspect the cave mouths and ground contacts before final UV and Tint work."
+  },
+  {
+    "file": "props-01-live.blend",
+    "mode": "OBJECT",
+    "active": "Live Bridge",
+    "next_step": "Live Bridge is selected. Move its curve points; change Landing Pad Radius. Select Live Tower or Live Pedestal to compare their controls in Start Here."
+  },
+  {
+    "file": "outdoor-05-floor-patches.blend",
+    "mode": "EDIT_MESH",
+    "active": "Two floor patches",
+    "next_step": "Separate alternative exercise. Two 2 x 2 floor patches (eight faces) are selected in one mesh. Edit Mode Workshop > Build from selected faces > Live Tunnel between Floor Patches. Opening Width 0 fits each facing edge; Opening Height 3, Bend 2 tiles, Outer Skin on. The floor mesh is not changed."
+  },
+  {
+    "file": "outdoor-06-patch-tunnel.blend",
+    "mode": "OBJECT",
+    "active": "Tunnel between Floors",
+    "next_step": "Comparison: the Live Tunnel mouths stand on the selected patches' facing sides. Tab edits the middle spine points; leave both ends and closed mouths alone. Convert to Mesh Copies bakes a separate tunnel; the floor mesh is unchanged."
+  }
+]

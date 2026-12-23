@@ -1,0 +1,42 @@
+[
+  {
+    "checkpoint": "02-small-room",
+    "sides": 5,
+    "columns_per_side": 1,
+    "faces": 14,
+    "passed": true
+  },
+  {
+    "checkpoint": "03-small-room-dome",
+    "sides": 5,
+    "columns_per_side": 2,
+    "faces": 92,
+    "passed": true
+  },
+  {
+    "checkpoint": "05-box-room-mesh",
+    "width": 6,
+    "length": 8,
+    "faces": 196,
+    "source_hidden": true,
+    "passed": true
+  },
+  {
+    "checkpoint": "07-room-from-bare-loop",
+    "floor": true,
+    "input_edges": 28,
+    "input_faces": 0,
+    "passed": true
+  },
+  {
+    "checkpoint": "09-room-over-existing-floor",
+    "floor": false,
+    "input_faces": 48,
+    "passed": true
+  },
+  {
+    "checkpoint": "01-room-face",
+    "selected_faces": 1,
+    "passed": true
+  }
+]

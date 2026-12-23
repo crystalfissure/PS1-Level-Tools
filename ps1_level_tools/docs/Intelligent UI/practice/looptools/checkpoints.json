@@ -1,0 +1,62 @@
+[
+  {
+    "file": "01-ledge-chain.blend",
+    "lesson": "Even edge spacing, curved ledges and docking flats",
+    "next_step": "Both long edges of the Ledge are selected as two separate chains. Run Space Edges Evenly, then Undo and try Bend Edge Arc.",
+    "mode": "EDIT_MESH",
+    "active": "Ledge",
+    "select_mode": [
+      "EDGE"
+    ]
+  },
+  {
+    "file": "02-docking-loop.blend",
+    "lesson": "Even edge spacing, curved ledges and docking flats",
+    "next_step": "The outer edge loop of the Room Floor is selected. Run Regular Polygon Loop and look from above (numpad 7).",
+    "mode": "EDIT_MESH",
+    "active": "Room Floor",
+    "select_mode": [
+      "EDGE"
+    ]
+  },
+  {
+    "file": "03-warped-patch.blend",
+    "lesson": "Even edge spacing, curved ledges and docking flats",
+    "next_step": "Every face of the Warped Floor is selected. Run Flatten Coplanar with Plane Z Level.",
+    "mode": "EDIT_MESH",
+    "active": "Warped Floor",
+    "select_mode": [
+      "FACE"
+    ]
+  },
+  {
+    "file": "04-wall-corner.blend",
+    "lesson": "Chamfer a stacked wall corner",
+    "next_step": "The three vertical edges of the outside corner are selected (the whole stack). Run Chamfer Wall Corner.",
+    "mode": "EDIT_MESH",
+    "active": "Courtyard Wall",
+    "select_mode": [
+      "EDGE"
+    ]
+  },
+  {
+    "file": "05-profiles-4-6.blend",
+    "lesson": "Loft profiles and bridge different widths",
+    "next_step": "The facing edges of both ledges are selected: 4 vertices near, 6 far. Run Loft / Bridge Profiles.",
+    "mode": "EDIT_MESH",
+    "active": "Bridge Banks",
+    "select_mode": [
+      "EDGE"
+    ]
+  },
+  {
+    "file": "06-profiles-three.blend",
+    "lesson": "Loft profiles and bridge different widths",
+    "next_step": "Three separate 4-vertex profiles are selected; the middle one is a tile higher. Run Loft / Bridge Profiles.",
+    "mode": "EDIT_MESH",
+    "active": "Three Profiles",
+    "select_mode": [
+      "EDGE"
+    ]
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "lesson": "live-revolve-profile",
+    "profile_points": 8,
+    "evaluated_faces": 28,
+    "passed": true
+  },
+  {
+    "lesson": "bend-cuts",
+    "stations": [
+      -3.0,
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0,
+      3.0
+    ],
+    "vertices_after": 28,
+    "same_outer_box": true,
+    "passed": true
+  },
+  {
+    "lesson": "subdivide-edges-by-tiles",
+    "selected_parts": 6,
+    "adjoining_faces": 7,
+    "passed": true
+  },
+  {
+    "lesson": "set-faces-to-default-tile",
+    "selected_faces": 2,
+    "tile_boxes": [
+      [
+        0.501953125,
+        0.501953125,
+        0.24609375,
+        0.24609375
+      ],
+      [
+        0.501953125,
+        0.501953125,
+        0.24609375,
+        0.24609375
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "lesson": "set-faces-to-default-tile",
+    "alternative": "By Surface Role",
+    "role_boxes": [
+      [
+        0.501953125,
+        0.501953125,
+        0.24609375,
+        0.24609375
+      ],
+      [
+        0.001953125,
+        0.251953125,
+        0.24609375,
+        0.24609375
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "checkpoint": "07-long-edge",
+    "selection": "edges",
+    "count": 1,
+    "passed": true
+  },
+  {
+    "checkpoint": "08-tile-edge-parts",
+    "selection": "edges",
+    "count": 6,
+    "passed": true
+  },
+  {
+    "checkpoint": "09-whole-atlas",
+    "selection": "faces",
+    "count": 2,
+    "passed": true
+  },
+  {
+    "checkpoint": "10-default-tile",
+    "selection": "faces",
+    "count": 2,
+    "passed": true
+  },
+  {
+    "checkpoint": "11-role-tiles",
+    "selection": "faces",
+    "count": 2,
+    "passed": true
+  }
+]

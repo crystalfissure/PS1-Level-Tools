@@ -1,0 +1,80 @@
+[
+  {
+    "lesson": "plan-short-level",
+    "template": "Three areas",
+    "areas": 3,
+    "passed": true
+  },
+  {
+    "lesson": "plan-short-level",
+    "reshaped_area": "Area_2_Plateau",
+    "hidden_comparison_not_area": true,
+    "added_area": "Area_Breather",
+    "areas": 4,
+    "passed": true
+  },
+  {
+    "lesson": "plan-short-level",
+    "built_areas": 4,
+    "ground_faces": 2938,
+    "preview_hidden": true,
+    "passed": true
+  },
+  {
+    "lesson": "plan-short-level",
+    "transition": "Arch Gate",
+    "separate_object": true,
+    "passed": true
+  },
+  {
+    "lesson": "plan-short-level",
+    "backdrop_points": 49,
+    "live": true,
+    "passed": true
+  },
+  {
+    "lesson": "trace-plan-from-level",
+    "areas": 3,
+    "heights": [
+      0,
+      2,
+      1
+    ],
+    "source_hidden": true,
+    "passed": true
+  },
+  {
+    "lesson": "trace-plan-from-level",
+    "rebuild_areas": 3,
+    "ground_faces": 1944,
+    "passed": true
+  },
+  {
+    "sweep": "vertical non-floor refused without a new plan",
+    "passed": true
+  },
+  {
+    "checkpoint": "01-cursor-marker",
+    "active": "Arrival cursor marker",
+    "mode": "OBJECT",
+    "passed": true
+  },
+  {
+    "checkpoint": "02-three-areas",
+    "active": "Plan_Route",
+    "mode": "OBJECT",
+    "passed": true
+  },
+  {
+    "checkpoint": "08-three-floor-source",
+    "active": "Three floor places",
+    "mode": "OBJECT",
+    "passed": true
+  },
+  {
+    "checkpoint": "09-traced-areas",
+    "active": "Plan_Route",
+    "mode": "OBJECT",
+    "passed": true
+  }
+]

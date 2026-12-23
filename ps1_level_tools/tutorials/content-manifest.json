@@ -1,0 +1,20 @@
+{
+  "blender": "5.2.2",
+  "checkpoints": [
+    {
+      "file": "00_start.blend",
+      "sha256": "8c85687b6f1093a302316c3f9cc0c671d36f72d109654477655336b97cdb6736",
+      "selected": null,
+      "visible_meshes": 0,
+      "note": "An intentionally blank workspace for building from scratch."
+    },
+    {
+      "file": "05_dressed.blend",
+      "sha256": "2a53471923c512bceb4f68a00a209bf199b065d15a279c020cbba0826e599b5d",
+      "selected": "Open Courtyard v2",
+      "visible_meshes": 7,
+      "note": "A doorway arch acts as a focal point beside the courtyard."
+    }
+  ],
+  "origin": "Original authored teaching assets, not authentic source-level geometry"
+}

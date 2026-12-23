@@ -1,0 +1,26 @@
+{
+  "code": "fd400d078d1d8720",
+  "blender": "5.2",
+  "built_with": "5.2.2 LTS",
+  "groups": [
+    "battlement_10",
+    "bend_3",
+    "bridge_15",
+    "cave_13",
+    "cave_core_9",
+    "drop_cave_6",
+    "fence_16",
+    "path_204800e00_14",
+    "prop_live_pedestal_14",
+    "prop_live_tower_14",
+    "revolve_9",
+    "room_18",
+    "section_loft_1",
+    "spline_ridge_18",
+    "spline_terrain_18",
+    "spline_wall_18",
+    "stair_run_1",
+    "stairs_11",
+    "tunnel_10"
+  ]
+}

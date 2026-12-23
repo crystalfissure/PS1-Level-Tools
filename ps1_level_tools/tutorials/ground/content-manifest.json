@@ -1,0 +1,7 @@
+{
+  "blender_version": "5.2.2",
+  "file": "01_wall_course.blend",
+  "sha256": "cfb247596a4686644969a773e06ff2bad7c87df0f7823935b110192e46c5d3a6",
+  "faces": 326,
+  "note": "Two nested Land regions: level 0 and level 2; Wall Course 1. Use Rebuild from Recipe then F9."
+}

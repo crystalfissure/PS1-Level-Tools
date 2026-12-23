@@ -1,0 +1,118 @@
+{
+  "blender": "5.2.2 LTS",
+  "tile_size": 2.048,
+  "checkpoints": [
+    {
+      "checkpoint": "01-valley.blend",
+      "mode": "OBJECT",
+      "active": "Valley floor",
+      "selected": [],
+      "vertices": 173,
+      "faces": 144,
+      "components": 1,
+      "check": {
+        "faces": 144,
+        "quads": 144,
+        "triangles": 0,
+        "open_edges": 56
+      }
+    },
+    {
+      "checkpoint": "02-rock-ring.blend",
+      "mode": "OBJECT",
+      "active": "Mountain Range",
+      "selected": [
+        "Mountain Range"
+      ],
+      "mixed_range": {
+        "range": "Mountain Range",
+        "guide_points": 26,
+        "closed": true,
+        "style": "MIXED",
+        "seed": 0,
+        "height": 7.0,
+        "side": "RIGHT",
+        "faces": 1215,
+        "quads": 1215,
+        "top": 15.474
+      },
+      "range": "Mountain Range",
+      "guide_points": 26,
+      "closed": true,
+      "style": "S1_ROCK",
+      "seed": 4,
+      "height": 7.0,
+      "side": "RIGHT",
+      "faces": 1616,
+      "quads": 1616,
+      "top": 10.088
+    },
+    {
+      "checkpoint": "03-fit-selection.blend",
+      "mode": "OBJECT",
+      "active": "Mountain Range",
+      "selected": [
+        "Mountain Range",
+        "Valley floor"
+      ],
+      "range": "Mountain Range",
+      "guide_points": 26,
+      "closed": true,
+      "style": "S1_ROCK",
+      "seed": 4,
+      "height": 7.0,
+      "side": "RIGHT",
+      "faces": 1616,
+      "quads": 1616,
+      "top": 10.088
+    },
+    {
+      "checkpoint": "04-fitted.blend",
+      "mode": "OBJECT",
+      "active": "Mountain Range",
+      "selected": [
+        "Mountain Range"
+      ],
+      "range": "Mountain Range",
+      "guide_points": 22,
+      "closed": true,
+      "style": "S1_ROCK",
+      "seed": 4,
+      "height": 7.0,
+      "side": "RIGHT",
+      "faces": 1056,
+      "quads": 1056,
+      "top": 9.815
+    },
+    {
+      "checkpoint": "05-around-selection.blend",
+      "mode": "OBJECT",
+      "active": "Mountain Range",
+      "selected": [
+        "Mountain Range"
+      ],
+      "follow_the_shape": {
+        "range": "Mountain Range.001",
+        "guide_points": 21,
+        "closed": true,
+        "style": "S3_HILLS",
+        "seed": 0,
+        "height": 5.0,
+        "side": "RIGHT",
+        "faces": 520,
+        "quads": 520,
+        "top": 7.125
+      },
+      "range": "Mountain Range",
+      "guide_points": 19,
+      "closed": true,
+      "style": "S3_HILLS",
+      "seed": 0,
+      "height": 5.0,
+      "side": "RIGHT",
+      "faces": 494,
+      "quads": 494,
+      "top": 7.117
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+WEBP DELIVERY IMAGES — 11 October 2026
+
+The Intelligent UI lessons now load WebP versions of shared guide pictures,
+the nine project/clinic renders, and the footprint thumbnail. The interactive
+SVG diagrams are unchanged. The project keeps the WebP only: a PNG a builder writes
+is removed once its WebP has been checked.
+
+The nine renders and thumbnail changed from 7,843,868 PNG bytes to 717,714
+WebP bytes: 90.8% smaller for the images delivered to the browser.
+Six outputs use lossless WebP; four use the existing converter's quality-99
+lossy policy. Images with important coloured selection lines remain lossless.
+
+The conversion reuses tools/convert_guide_images.py without changing its
+encoding policy. Every output is decoded to check dimensions; metadata is
+excluded. The existing content audit checks the updated shared image links.
+All nine dynamic render image files were also checked directly.
+
+REGENERATING DELIVERY IMAGES
+Use a Python installation with Pillow:
+
+  python "ps1_level_tools/docs/Intelligent UI/webp_assets.py"
+
+This converts missing or outdated project/clinic WebP images and the workshop
+footprint thumbnail. Individual PNG paths can be passed to convert only those
+images. --force re-encodes them. It deletes each render's PNG once its WebP has been
+read back and checked (--keep-png keeps it); the footprint thumbnail's PNG stays,
+because Blender's native gallery needs it.
+
+The background Blender checkpoint/render generator now converts each render
+automatically after writing and cleaning its PNG. Supply the external
+Pillow-enabled Python executable; Blender's bundled Python need not have Pillow:
+
+  blender --background --factory-startup --python "ps1_level_tools/docs/Intelligent UI/practice/expedition/build_expedition.py" -- --image-python "<Python executable with Pillow>"
+
+Regenerating checkpoints is optional; the current files are already converted.
+The generator should use Blender 5.2 as described in its existing instructions.
+
+PACKAGING AND BLENDER THUMBNAILS
+The existing release packager omits a PNG when a WebP of the same name sits
+beside it. This excludes documentation PNG masters from delivery when their
+folder is included in a package. The workshop's current release inclusion
+setting was not changed by this conversion.
+
+Blender's native footprint gallery still reads glimmer_star_island.png.
+Its browser-only WebP is therefore kept in Intelligent UI/assets/, rather
+than beside that native PNG, so packaging retains the thumbnail Blender needs.
+
+Reload an already-open workshop page to pick up the changed image references.
+
+12 OCTOBER UPDATE
+All practice-render folders are now included in the default conversion pass,
+including materials/lighting and the UV/facing clinics. Browser references use
+WebP throughout. PNG masters under practice/*/renders/ are kept locally and
+ignored by Git; the WebP deliveries and Blender checkpoints are tracked.
+On a fresh clone, regenerate masters with the relevant Blender builder before
+converting changed images. The finish/review builders accept --image-python
+for automatic conversion, or webp_assets.py can be run separately.
+The temporary footprint conversion folder is created under workshop assets
+with a checked path, avoiding Windows sandbox temporary-directory cleanup errors.

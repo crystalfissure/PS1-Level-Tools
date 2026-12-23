@@ -1,0 +1,127 @@
+/* Shared offline palette, shapes and fonts for the Workshop, reading edition and Tool Guide. */
+/* Use the reader's installed fonts; no font files or remote services are needed. */
+@font-face {
+  font-family: "Workshop Effra";
+  src: local("Effra Bold"), local("Effra-Bold");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Workshop Akkurat";
+  src: local("Akkurat");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+/* One shape rule for every page:
+   --radius     every box: cards, callouts, buttons, inputs, tables, images, dialogs;
+   --radius-sm  small inline marks: kbd, code, tags, highlights, badges;
+   --stripe     the coloured edge of a callout. A striped box always has the stripe on its
+                left, with square left corners, so the stripe stays a straight line.
+                Purple = what to do or check, orange = the key idea or where you are,
+                yellow = caution. */
+:root {
+  --radius: 6px;
+  --radius-sm: 3px;
+  --stripe: 3px;
+  --sidebar-width: 300px;          /* every page's left column */
+  --sidebar-width-narrow: 270px;   /* windows 1100px wide or less */
+  --font-heading: "Workshop Effra", "Effra", "Aptos Display", "Trebuchet MS", sans-serif;
+  --font-text: "Workshop Akkurat", "Akkurat", "Aptos", "Segoe UI", sans-serif;
+}
+:root {
+  color-scheme: light;
+  --bg: #f8f5fc;
+  --paper: #fffefd;
+  --ink: #2b2232;
+  --muted: #62576b;
+  --line: #ded2e6;
+  --soft: #f0eafa;
+  --accent: #653a8a;
+  --accent-soft: #e9def7;
+  --purple: #7845ad;
+  --purple-soft: #eee3fa;
+  --orange: #ad5c2d;
+  --orange-soft: #fff0db;
+  --yellow: #a9761d;
+  --yellow-soft: #fff3d1;
+  --rock: #b69b86;
+  --rock-dark: #806c65;
+  --grass: #b6bf89;
+  --water: #91bac5;
+  --diagram: #f8f1ee;
+  --shadow: 0 12px 34px #38204818;
+  --danger: #a74238;
+  --scale-stroke: rgba(112, 60, 166, .08);
+  --glow-violet: rgba(150, 102, 208, .14);
+  --glow-gold: rgba(239, 183, 89, .10);
+  --page-background:
+    radial-gradient(ellipse 880px 620px at 90% -10%, var(--glow-violet), transparent 70%),
+    radial-gradient(ellipse 760px 600px at -10% 100%, var(--glow-gold), transparent 70%),
+    var(--bg);
+  --sidebar-background:
+    radial-gradient(circle at 50% 0, transparent 21px, var(--scale-stroke) 22px, transparent 23px) 0 0 / 48px 30px,
+    radial-gradient(circle at 50% 0, transparent 21px, var(--scale-stroke) 22px, transparent 23px) 24px 15px / 48px 30px,
+    linear-gradient(150deg, var(--paper), var(--bg) 70%, var(--soft));
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1e1726;
+  --paper: #2b2233;
+  --ink: #f6edf7;
+  --muted: #c6b8cb;
+  --line: #58455d;
+  --soft: #392d41;
+  --accent: #e0b8f3;
+  --accent-soft: #483653;
+  --purple: #d6a5ee;
+  --purple-soft: #473350;
+  --orange: #ffb47d;
+  --orange-soft: #56382f;
+  --yellow: #ffe09a;
+  --yellow-soft: #51432f;
+  --rock: #aa8b77;
+  --rock-dark: #7d645d;
+  --grass: #89966d;
+  --water: #7aa4ae;
+  --diagram: #2f2635;
+  --shadow: none;
+  --danger: #f7a397;
+  --scale-stroke: rgba(215, 167, 245, .085);
+  --glow-violet: rgba(114, 73, 171, .22);
+  --glow-gold: rgba(185, 101, 44, .11);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --bg: #1e1726;
+    --paper: #2b2233;
+    --ink: #f6edf7;
+    --muted: #c6b8cb;
+    --line: #58455d;
+    --soft: #392d41;
+    --accent: #e0b8f3;
+    --accent-soft: #483653;
+    --purple: #d6a5ee;
+    --purple-soft: #473350;
+    --orange: #ffb47d;
+    --orange-soft: #56382f;
+    --yellow: #ffe09a;
+    --yellow-soft: #51432f;
+    --rock: #aa8b77;
+    --rock-dark: #7d645d;
+    --grass: #89966d;
+    --water: #7aa4ae;
+    --diagram: #2f2635;
+    --shadow: none;
+    --danger: #f7a397;
+    --scale-stroke: rgba(215, 167, 245, .085);
+    --glow-violet: rgba(114, 73, 171, .22);
+    --glow-gold: rgba(185, 101, 44, .11);
+  }
+}
+/* theme.js sets this for one frame while the theme changes, so nothing fades half-way between themes. */
+.theme-changing,.theme-changing *,.theme-changing *::before,.theme-changing *::after{transition:none!important}
+.topbar{position:relative}
+.topbar::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--purple),var(--orange) 48%,var(--yellow) 70%,var(--purple));opacity:.72;pointer-events:none}

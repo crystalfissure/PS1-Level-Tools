@@ -1,0 +1,111 @@
+{
+  "blender": "4.4.0",
+  "tile_size": 2.048,
+  "checks": [
+    {
+      "file": "01-ledge-chain.blend",
+      "operator": "ps1.edge_space_even",
+      "settings": {},
+      "result": [
+        "FINISHED"
+      ],
+      "faces": 5,
+      "quads": 5,
+      "tris": 0,
+      "ngons": 0,
+      "passed": true
+    },
+    {
+      "file": "01-ledge-chain.blend",
+      "operator": "ps1.edge_arc_bend",
+      "settings": {
+        "plane": "XY",
+        "sagitta": 1.0
+      },
+      "result": [
+        "FINISHED"
+      ],
+      "faces": 5,
+      "quads": 5,
+      "tris": 0,
+      "ngons": 0,
+      "passed": true
+    },
+    {
+      "file": "02-docking-loop.blend",
+      "operator": "ps1.loop_circle_polygon",
+      "settings": {},
+      "result": [
+        "FINISHED"
+      ],
+      "faces": 8,
+      "quads": 8,
+      "tris": 0,
+      "ngons": 0,
+      "passed": true
+    },
+    {
+      "file": "03-warped-patch.blend",
+      "operator": "ps1.flatten_coplanar",
+      "settings": {
+        "mode": "Z_LEVEL"
+      },
+      "result": [
+        "FINISHED"
+      ],
+      "faces": 9,
+      "quads": 9,
+      "tris": 0,
+      "ngons": 0,
+      "passed": true
+    },
+    {
+      "file": "04-wall-corner.blend",
+      "operator": "ps1.chamfer_corner",
+      "settings": {
+        "width": 0.5,
+        "segments": 1
+      },
+      "result": [
+        "FINISHED"
+      ],
+      "faces": 15,
+      "quads": 15,
+      "tris": 0,
+      "ngons": 0,
+      "passed": true
+    },
+    {
+      "file": "05-profiles-4-6.blend",
+      "operator": "ps1.loft_loops",
+      "settings": {
+        "length_spacing": 0.0,
+        "arch_sagitta": 0.0
+      },
+      "result": [
+        "FINISHED"
+      ],
+      "faces": 13,
+      "quads": 11,
+      "tris": 2,
+      "ngons": 0,
+      "passed": true
+    },
+    {
+      "file": "06-profiles-three.blend",
+      "operator": "ps1.loft_loops",
+      "settings": {
+        "length_spacing": 1.0,
+        "arch_sagitta": 0.0
+      },
+      "result": [
+        "FINISHED"
+      ],
+      "faces": 30,
+      "quads": 30,
+      "tris": 0,
+      "ngons": 0,
+      "passed": true
+    }
+  ]
+}

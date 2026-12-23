@@ -1,0 +1,35 @@
+[
+  {
+    "lesson": "live-stair-flight",
+    "selected_faces": 1,
+    "evaluated_faces": 40,
+    "passed": true
+  },
+  {
+    "lesson": "live-battlement",
+    "selected_faces": 1,
+    "evaluated_faces": 29,
+    "passed": true
+  },
+  {
+    "lesson": "inset-by-tiles",
+    "selected_inner_faces": 4,
+    "faces_after": 72,
+    "passed": true
+  },
+  {
+    "checkpoint": "01-stair-face",
+    "selected_faces": 1,
+    "passed": true
+  },
+  {
+    "checkpoint": "03-battlement-face",
+    "selected_faces": 1,
+    "passed": true
+  },
+  {
+    "checkpoint": "05-pool-faces",
+    "selected_faces": 4,
+    "passed": true
+  }
+]

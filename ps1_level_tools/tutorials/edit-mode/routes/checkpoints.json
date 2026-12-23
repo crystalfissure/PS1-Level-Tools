@@ -1,0 +1,26 @@
+[
+  {
+    "file": "01_route_edges.blend",
+    "next_step": "The loose route edges are selected. Run Path from Edge Chain with both widths at 2 tiles."
+  },
+  {
+    "file": "02_grade_path.blend",
+    "next_step": "The new path faces are selected. Run Grade Path: Even Climb, both landings 0."
+  },
+  {
+    "file": "03_join_path.blend",
+    "next_step": "The path end and two floor entrance edges are selected. Run Bridge between Edges: Thickness 0, Kerb 0."
+  },
+  {
+    "file": "04_mark_entrance.blend",
+    "next_step": "The two entrance edges are selected. Run Mark Cave Entrance. Switch to Face Select and select only the 6 by 6 floor beyond the path."
+  },
+  {
+    "file": "05_cave_floor.blend",
+    "next_step": "Entrance edges are marked and the floor is selected. Choose Face Builders > Live Room on the Faces > Cave Chamber (any floor), then Bake and Join."
+  },
+  {
+    "file": "06_finished.blend",
+    "next_step": "The cave shell is selected. The floor and path remain joined. The marked edges are its mouth. Compare with the earlier checkpoints."
+  }
+]

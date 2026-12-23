@@ -1,0 +1,89 @@
+{
+  "blender": "5.2.3 LTS",
+  "tile_size": 2.048,
+  "checkpoints": [
+    {
+      "checkpoint": "01-level.blend",
+      "mode": "OBJECT",
+      "active": "Cliff-top level",
+      "selected": [
+        "Cliff-top level"
+      ],
+      "vertices": 195,
+      "faces": 168,
+      "components": 1,
+      "check": {
+        "faces": 168,
+        "quads": 168,
+        "triangles": 0,
+        "open_edges": 52
+      }
+    },
+    {
+      "checkpoint": "02-walled.blend",
+      "mode": "OBJECT",
+      "active": "Cliff-top level",
+      "selected": [
+        "Cliff-top level"
+      ],
+      "vertices": 255,
+      "faces": 260,
+      "components": 1,
+      "check": {
+        "faces": 260,
+        "quads": 194,
+        "triangles": 66,
+        "open_edges": 54
+      },
+      "battlement_arrows": [
+        "Wall Height",
+        "Merlon Height",
+        "Thickness",
+        "Guide End"
+      ]
+    },
+    {
+      "checkpoint": "03-fenced.blend",
+      "mode": "OBJECT",
+      "active": "Cliff-top level",
+      "selected": [
+        "Cliff-top level"
+      ],
+      "vertices": 419,
+      "faces": 439,
+      "components": 11,
+      "check": {
+        "faces": 439,
+        "quads": 263,
+        "triangles": 176,
+        "open_edges": 134
+      }
+    },
+    {
+      "checkpoint": "04-finished.blend",
+      "mode": "OBJECT",
+      "active": "Cliff-top level",
+      "selected": [
+        "Cliff-top level"
+      ],
+      "vertices": 454,
+      "faces": 503,
+      "components": 11,
+      "check": {
+        "faces": 503,
+        "quads": 269,
+        "triangles": 234,
+        "open_edges": 134
+      },
+      "guides": [
+        "Cliff-top level Battlement",
+        "Cliff-top level Fence",
+        "Cliff-top level Stair Flight"
+      ],
+      "stair_arrows": [
+        "Width",
+        "Guide End"
+      ]
+    }
+  ]
+}

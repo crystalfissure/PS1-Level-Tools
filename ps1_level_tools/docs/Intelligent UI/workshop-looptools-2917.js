@@ -1,0 +1,22 @@
+"use strict";
+(() => {
+ const chain=(points,h)=>points.slice(1).map((p,i)=>h.line(...points[i],...p)).join('')+points.map(p=>h.circle(...p,5)).join('');
+ Object.assign(window.PS1_MORE_LABS,{
+  'viewport-atlas':{
+   defaults:{atlas:true},controls(s,h){return h.check('atlas','Existing atlas material chosen',s.atlas);},
+   draw(s,h){let g=h.text(45,48,'PS1 viewport preset');for(let i=0;i<8;i++)g+=h.line(90+i*52,95,90+i*52,255);for(let i=0;i<4;i++)g+=h.line(90,95+i*52,454,95+i*52);g+=h.text(290,287,'Grid scale: one Level Units tile','','middle')+h.text(290,312,s.atlas?'Solid: Flat lighting + Texture colour':'Solid: Flat lighting + Vertex colour','minor','middle');return{graphic:h.svg(g,'Grid scaled to one Level Units tile.'),status:s.atlas?'Atlas image nodes use Closest filtering. Use Material Preview for texture × Tint shader evaluation; map each face to its intended tile.':'Vertex colour is the fallback view. The preset supplies no atlas artwork or material shader.'};}
+  },
+  'looptools-shaping':{
+   defaults:{shape:'space'},controls(s,h){return h.select('shape','Shaping example',[['space','Even chain'],['arc','Arc in plan'],['polygon','Eight-sided docking loop']],s.shape);},
+   draw(s,h){let pts=[];if(s.shape==='polygon'){for(let i=0;i<8;i++){const a=Math.PI/8+2*Math.PI*i/8;pts.push([290+108*Math.cos(a),178+108*Math.sin(a)]);}pts.push(pts[0]);}else for(let i=0;i<6;i++){const t=i/5;pts.push([85+410*t,190-(s.shape==='arc'?80*4*t*(1-t):0)]);}let g=h.text(45,43,s.shape==='polygon'?'Closed loop · cardinal docking flats':'Open chain · endpoints kept')+chain(pts,h);g+=h.text(290,310,'Selected positions change; existing UV values are kept','minor','middle');return{graphic:h.svg(g,'Schematic of '+s.shape+' vertex placement.'),status:s.shape==='polygon'?'A regular octagon can dock to X/Y corridors along its flats. Radius 0 fits the input; this diagram does not bridge or weld another floor.':s.shape==='arc'?'Bend Edge Arc uses a parabolic midpoint offset in tiles. Horizontal XY bends in plan and keeps heights; Vertical Arch raises the middle and keeps the plan route.':'Space Edges Evenly resamples along the original route. An open chain keeps both endpoints; choose an unbranched selection.'};}
+  },
+  'corner-chamfer':{
+   defaults:{segments:'1'},controls(s,h){return h.select('segments','Corner segments',[['1','1 · flat bevel'],['3','3 · segmented corner']],s.segments);},
+   draw(s,h){const n=Number(s.segments),pts=[[95,250],[95,130]];for(let i=0;i<=n;i++){const t=i/n;pts.push([95+85*t,130-85*t+Math.sin(Math.PI*t)*14]);}pts.push([460,45]);let g=h.text(45,40,'Plan schematic · horizontal wall rows continue')+chain(pts,h)+h.line(95,130,95,45)+h.line(95,45,180,45)+h.text(290,310,'Safe width is limited by neighbouring edges','minor','middle');return{graphic:h.svg(g,'Wall corner with '+n+' bevel segments.'),status:n===1?'One segment produces a narrow flat bevel. Select a vertical manifold 90° corner stack; inspect the new face UVs afterward.':'Additional segments add corner columns. This schematic illustrates the silhouette; the actual wall selection is validated before editing.'};}
+  },
+  'loft-bridge':{
+   defaults:{count:'6'},controls(s,h){return h.select('count','Second open profile',[['4','4 vertices · matching'],['6','6 vertices · wider'],['5','5 vertices · odd difference']],s.count);},
+   draw(s,h){const m=Number(s.count),extra=m-4,left=Math.floor(extra/2),a=Array.from({length:4},(_,i)=>[100,105+i*42]),b=Array.from({length:m},(_,i)=>[460,105-left*42+i*42]);let g=h.text(35,38,'Open profiles · quad centre, transition shoulders');for(let i=0;i<3;i++)g+=h.poly([a[i],a[i+1],b[i+left+1],b[i+left]],'var(--grass)');for(let i=0;i<left;i++)g+=h.poly([a[0],b[i+1],b[i]],'var(--purple-soft)');for(let i=left+3;i<m-1;i++)g+=h.poly([a[3],b[i+1],b[i]],'var(--purple-soft)');g+=chain(a,h)+chain(b,h)+h.text(290,320,'Three centre quads · '+extra+' shoulder triangles','minor','middle');return{graphic:h.svg(g,'Bridge between profiles of four and '+m+' vertices.'),status:extra===0?'Matching profiles connect as quads and gain equal rows near a positive Length Spacing (tiles).':extra%2?'The odd width difference has one extra shoulder triangle on one side. With Length Spacing, new rows keep the first profile’s count and the triangles sit in the last row.':'Extra profile intervals become balanced outer shoulder triangles while the matched centre intervals remain quads.'};}
+  }
+ });
+})();

@@ -1,0 +1,86 @@
+name: Bug report
+description: A tool did the wrong thing, stopped with an error or gave a confusing result
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Short answers are fine: the tool, what was selected and what happened are the most useful parts.
+
+        **Issues are public.** Before you attach a picture or a scene, check that it does not show a folder with your name in it or artwork you cannot share.
+  - type: input
+    id: tool
+    attributes:
+      label: Which tool?
+      description: The name on the button, or the lesson if it was in the Workshop.
+      placeholder: Stairs from Edges
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Which mode were you in?
+      options:
+        - Object Mode
+        - Edit Mode, on a mesh
+        - Edit Mode, on a guide curve
+        - Installing, updating or the Workshop pages
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: Start with what was selected, then list each step and any setting you changed.
+      placeholder: |
+        1. Selected four rim edges above a sloping bank
+        2. Ran Stairs and chose Stair Flight
+        3. Set Rise to -2 in F9
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+      description: A screenshot helps. You can drag one into this box.
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Any warning or error?
+      description: Copy the text from the bottom of the Blender window or the pop-up. On Windows, Window > Toggle System Console shows longer errors. Remove any folder names that include yours.
+      render: text
+  - type: input
+    id: blender
+    attributes:
+      label: Blender version
+      description: It is on the splash screen and under Help > About Blender.
+      placeholder: 5.2.2
+    validations:
+      required: true
+  - type: input
+    id: addon
+    attributes:
+      label: PS1 Level Tools version
+      description: Edit > Preferences > Add-ons, under PS1 Level Tools.
+      placeholder: 3.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: scene
+    attributes:
+      label: Example scene (optional)
+      description: |
+        A small .blend is the quickest thing to check. Zip a copy and drag it here, after deleting objects and pictures you do not want to share. For a scale problem, give the Level Units preset and the length of one edge you know.

@@ -1,0 +1,84 @@
+{
+  "blender": "4.4.0",
+  "tile_size": 2.048,
+  "checks": [
+    {
+      "lesson": "Fill Gaps / Low Mesa",
+      "result": [
+        "FINISHED"
+      ],
+      "vertices": 360,
+      "faces": 331,
+      "nonmanifold_junctions": 0
+    },
+    {
+      "lesson": "Live Cave / Closed",
+      "result": [
+        "FINISHED"
+      ]
+    },
+    {
+      "lesson": "Live Cave / Branch",
+      "result": [
+        "FINISHED"
+      ]
+    },
+    {
+      "lesson": "Live Cave / Open Exit",
+      "result": [
+        "FINISHED"
+      ]
+    },
+    {
+      "lesson": "Steps / six risers",
+      "result": [
+        "FINISHED"
+      ],
+      "vertices": 40,
+      "faces": 32,
+      "nonmanifold_junctions": 0
+    },
+    {
+      "lesson": "Ramp / grass with sides",
+      "result": [
+        "FINISHED"
+      ],
+      "vertices": 42,
+      "faces": 29,
+      "nonmanifold_junctions": 0
+    },
+    {
+      "lesson": "Bridge / arch and kerbs",
+      "result": [
+        "FINISHED"
+      ],
+      "vertices": 112,
+      "faces": 102,
+      "nonmanifold_junctions": 0
+    },
+    {
+      "lesson": "Live Tunnel / connected loops",
+      "result": [
+        "FINISHED"
+      ]
+    },
+    {
+      "lesson": "Arch / Doorway",
+      "result": [
+        "FINISHED"
+      ],
+      "vertices": 60,
+      "modifiers": [
+        "SIMPLE_DEFORM"
+      ]
+    },
+    {
+      "lesson": "Lattice / cage",
+      "result": [
+        "FINISHED"
+      ],
+      "cage_points": 18,
+      "deformation_verified": true
+    }
+  ]
+}

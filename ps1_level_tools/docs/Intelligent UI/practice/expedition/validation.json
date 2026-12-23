@@ -1,0 +1,77 @@
+{
+  "blender": "5.2.2 LTS",
+  "checks": [
+    {
+      "checkpoint": "01-courtyard.blend",
+      "vertices": 121,
+      "faces": 92,
+      "components": 2,
+      "junctions_over_two_faces": 0,
+      "selected_edges": 28,
+      "selected_faces": 0
+    },
+    {
+      "checkpoint": "02-bridge.blend",
+      "vertices": 150,
+      "faces": 120,
+      "components": 2,
+      "junctions_over_two_faces": 0,
+      "selected_edges": 4,
+      "selected_faces": 0
+    },
+    {
+      "checkpoint": "clinic-selection.blend",
+      "vertices": 150,
+      "faces": 120,
+      "components": 2,
+      "junctions_over_two_faces": 0,
+      "selected_edges": 24,
+      "selected_faces": 0
+    },
+    {
+      "checkpoint": "03-entrance.blend",
+      "vertices": 171,
+      "faces": 136,
+      "components": 1,
+      "junctions_over_two_faces": 0,
+      "selected_edges": 2,
+      "selected_faces": 0
+    },
+    {
+      "checkpoint": "04-cave-floor.blend",
+      "vertices": 171,
+      "faces": 136,
+      "components": 1,
+      "junctions_over_two_faces": 0,
+      "selected_edges": 84,
+      "selected_faces": 36
+    },
+    {
+      "checkpoint": "05-finished.blend",
+      "vertices": 290,
+      "faces": 282,
+      "components": 1,
+      "junctions_over_two_faces": 0,
+      "selected_edges": 287,
+      "selected_faces": 146
+    },
+    {
+      "checkpoint": "clinic-seam-before.blend",
+      "vertices": 8,
+      "faces": 2,
+      "components": 2,
+      "junctions_over_two_faces": 0,
+      "selected_edges": 0,
+      "selected_faces": 0
+    },
+    {
+      "checkpoint": "clinic-seam-after.blend",
+      "vertices": 6,
+      "faces": 2,
+      "components": 1,
+      "junctions_over_two_faces": 0,
+      "selected_edges": 1,
+      "selected_faces": 0
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+# Keep the extension byte for byte as it is in the download.
+ps1_level_tools/** -text
+*.blend binary
+*.png binary
+*.webp binary
+*.zip binary

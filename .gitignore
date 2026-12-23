@@ -1,0 +1,12 @@
+# Downloads are attached to GitHub Releases.
+/dist/
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

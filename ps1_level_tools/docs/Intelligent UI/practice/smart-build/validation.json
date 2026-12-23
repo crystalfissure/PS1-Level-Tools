@@ -1,0 +1,73 @@
+{
+  "blender": "5.2.2 LTS",
+  "tile_size": 2.048,
+  "checks": [
+    {
+      "file": "01-two-ledges.blend",
+      "operator": "ps1.smart_build",
+      "seen": "two edge runs 3 tiles apart, 2 tiles drop",
+      "offered": [
+        "Stairs",
+        "Ramp between Edges",
+        "Bridge between Edges",
+        "Loft / Bridge Profiles",
+        "Stitch Edges"
+      ],
+      "ran": "ps1.stairs_from_edges",
+      "result": [
+        "FINISHED"
+      ],
+      "faces": 40,
+      "quads": 36,
+      "tris": 4,
+      "ngons": 0,
+      "passed": true
+    },
+    {
+      "file": "02-floor-patch.blend",
+      "operator": "ps1.smart_build",
+      "seen": "4 faces of floor",
+      "offered": [
+        "Raise Terrace",
+        "Sink Pool",
+        "Grow Tower / Pedestal",
+        "Grow Hill / Peak",
+        "Add Roof",
+        "Paved Path (kerbed)",
+        "Slope in a Direction",
+        "Cave Chamber (Live Room)",
+        "Live Drop Cave",
+        "Mountains around Area"
+      ],
+      "ran": "ps1.raise_terrace",
+      "result": [
+        "FINISHED"
+      ],
+      "faces": 44,
+      "quads": 44,
+      "tris": 0,
+      "ngons": 0,
+      "passed": true
+    },
+    {
+      "file": "03-ground-hole.blend",
+      "operator": "ps1.smart_build",
+      "seen": "one closed loop of 8 vertices round a hole in the ground",
+      "offered": [
+        "Quad Fill",
+        "Live Drop Cave",
+        "Wall Down from Edges",
+        "Regular Polygon Loop"
+      ],
+      "ran": "ps1.quad_fill",
+      "result": [
+        "FINISHED"
+      ],
+      "faces": 16,
+      "quads": 16,
+      "tris": 0,
+      "ngons": 0,
+      "passed": true
+    }
+  ]
+}

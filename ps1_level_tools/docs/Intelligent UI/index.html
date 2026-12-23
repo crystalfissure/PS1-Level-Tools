@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>PS1 Level Tools · Interactive workshop</title>
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="workshop.css">
+  <link rel="stylesheet" href="typography.css">
+  <script defer src="lessons.js"></script>
+  <script defer src="workshop-more.js"></script>
+  <script defer src="workshop-299.js"></script>
+  <script defer src="workshop-building.js"></script>
+  <script defer src="workshop-expedition.js"></script>
+  <script defer src="workshop-refine.js"></script>
+  <script defer src="workshop-finish.js"></script>
+  <script defer src="workshop-quality.js"></script>
+  <script defer src="workshop-foundations.js"></script>
+  <script defer src="workshop-looptools-2917.js"></script>
+  <script defer src="workshop-smart-2919.js"></script>
+  <script defer src="workshop-finder.js"></script>
+  <script defer src="workshop-outdoor.js"></script>
+  <script defer src="workshop-wall-rows.js"></script>
+  <script defer src="workshop-tool-gaps.js"></script>
+  <script defer src="workshop-finish-course.js"></script>
+  <script defer src="lesson-origins.js"></script>
+  <script defer src="learning-routes.js"></script>
+  <script defer src="lesson-groups.js"></script>
+  <script defer src="workshop-meta.js"></script>
+  <script defer src="tool-index.js"></script>
+  <script defer src="lesson-search.js"></script>
+  <script defer src="../theme.js"></script>
+  <script defer src="workshop.js"></script>
+</head>
+<body>
+  <a class="skip" href="#lesson">Skip to lesson</a>
+  <header class="topbar">
+    <a class="brand" href="#outdoor-area"><span class="brand-mark" aria-hidden="true">◇</span> PS1 Level Tools <span class="version">Workshop</span></a>
+    <div class="top-actions">
+      <button id="open-search" class="primary" type="button" data-open-search aria-haspopup="dialog" aria-keyshortcuts="/">Search tutorials <kbd aria-hidden="true">/</kbd></button>
+      <button id="theme" aria-label="Switch to dark theme">Dark theme</button><button id="print">Print lesson</button>
+    </div>
+  </header>
+  <dialog id="search" aria-labelledby="search-title">
+    <div class="search-header">
+      <h2 id="search-title">Search tutorials</h2>
+      <button id="close-search" type="button">Close</button>
+    </div>
+    <div class="lesson-search">
+      <label for="lesson-search">Search lessons, tools and guide</label>
+      <input id="lesson-search" type="search" placeholder="Try stairs, bisect, #tile-line…" autocomplete="off" autofocus aria-controls="search-results" aria-describedby="search-status">
+      <div class="search-filters" role="group" aria-label="Result type">
+        <button type="button" data-search-scope="all" aria-pressed="true">All results</button>
+        <button type="button" data-search-scope="lesson" aria-pressed="false">Lessons</button>
+        <button type="button" data-search-scope="tool" aria-pressed="false">Tools</button>
+        <button type="button" data-search-scope="guide" aria-pressed="false">Guide</button>
+      </div>
+      <p id="search-status" role="status" aria-live="polite"></p>
+    </div>
+    <nav id="search-results" aria-label="Search results" hidden></nav>
+  </dialog>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Workshop navigation">
+      <p class="eyebrow">PS1 LEVEL TOOLS</p>
+      <h1>Lessons</h1>
+      <p class="intro">Open a practice file, change one thing at a time and compare your result with the pictures.</p>
+      <button class="sidebar-search" type="button" data-open-search aria-haspopup="dialog">Search lessons and tools</button>
+      <a class="project-start" href="#outdoor-area"><strong>First project: an outdoor area →</strong><span>Ground, a cave and an upper ledge, with four saved stages to check your work against.</span></a>
+      <a class="guide-handoff" href="#lookout-project"><strong>Build a route for Unreal →</strong><span>Start with a grid, build the climb and check your FBX.</span></a>
+      <a class="guide-handoff" href="../BUILDING_GUIDE.html"><strong>Building guide →</strong><span>See each kind of build in pictures, then open its lesson.</span></a>
+      <a class="guide-handoff" href="../TOOL_GUIDE.html"><strong>Tool Guide →</strong><span>Look up any button by the Blender panel it is in.</span></a>
+      <details class="learning-routes"><summary>Choose a learning route</summary><div id="learning-routes"></div></details>
+      <nav id="lessons" aria-label="Lessons"></nav>
+      <nav id="tools-az" aria-label="Tools A–Z"></nav>
+      <div class="progress"><span id="progress-text">Loading lessons…</span><progress id="progress" max="125" value="0" aria-label="Completed lessons"></progress></div>
+      <details class="setup"><summary>Before you start</summary><ul>
+        <li>Install the <strong>PS1 Level Tools</strong> version shown at the top of this page, and restart Blender after updating.</li>
+        <li>In the 3D Viewport, press <kbd>N</kbd> and open the <strong>PS1 Tools</strong> tab.</li>
+        <li>Open practice files with <strong>File &gt; Open</strong>, then <strong>Save As</strong> so the original stays untouched.</li>
+        <li>Check the mode before you press <kbd>Tab</kbd>: some practice files already open in Edit Mode.</li>
+        <li>Shortcuts use Blender’s default keymap. In mesh Edit Mode the number-row keys <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> pick vertex, edge or face select; the numpad keys change the view. Curves select their points and handles their own way.</li>
+        <li>The diagrams on these pages never change your Blender scene.</li>
+      </ul></details>
+      <a class="reference-link" href="read.html">All lessons on one page, to read or print ↗</a>
+      <p class="sidebar-note">Planning a whole area? See the <a href="../TOOL_GUIDE.html#plan">Planner reference</a>.</p>
+    </aside>
+    <main id="lesson" tabindex="-1"></main>
+  </div>
+  <footer>PS1 Level Tools Workshop · <a href="README.txt">About these lessons</a></footer>
+  <noscript><p class="noscript">Interactive diagrams need JavaScript. <a href="read.html">Read the same lessons without JavaScript</a>.</p></noscript>
+</body>
+</html>
+

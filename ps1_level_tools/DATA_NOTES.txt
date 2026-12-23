@@ -1,0 +1,20 @@
+PS1 Level Tools | Data notes
+
+The software is distributed under GPL-3.0-or-later. See LICENSE.txt.
+
+The footprint catalogue mixes drawn shapes and measured plan outlines. Some
+outlines are horizontal boundary traces from Spyro levels, normalised around
+their centres. They describe shape and scale. They do not contain the complete
+source levels, their texture atlases, the player model or the game. The source
+tree records how these were measured in footprints/PROVENANCE.md.
+
+Setpieces packs are separate downloads that Find & Create can add. Their
+shapes and pictures come from the original levels, belong to their owners and
+are not covered by the software licence. This package contains none of them.
+
+Practice scenes and diagrams illustrate the tools. Play Test can use a
+separately supplied local character model. The game-specific names identify
+references and workflows. This project is independent of the games and their
+publishers. Third-party names and material remain with their respective
+owners. The software licence does not grant rights to external game assets.
+Use material you have permission to use and distribute.

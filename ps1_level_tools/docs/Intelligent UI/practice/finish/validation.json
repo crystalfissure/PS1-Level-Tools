@@ -1,0 +1,124 @@
+{
+  "blender": "4.4.3",
+  "parts": {
+    "courtyard": 56,
+    "bridge": 16,
+    "floor": 36,
+    "rock": 149
+  },
+  "checks": [
+    {
+      "checkpoint": "01-surface-start.blend",
+      "mode": "EDIT_MESH",
+      "prepared_faces": 56,
+      "vertices": 258,
+      "faces": 257,
+      "roles": {
+        "unassigned": 92,
+        "rock": 149,
+        "paving": 16
+      }
+    },
+    {
+      "checkpoint": "02-roles-ready.blend",
+      "mode": "EDIT_MESH",
+      "prepared_faces": 257,
+      "vertices": 258,
+      "faces": 257,
+      "roles": {
+        "grass": 56,
+        "floor": 36,
+        "rock": 149,
+        "paving": 16
+      }
+    },
+    {
+      "checkpoint": "03-textures-neutral.blend",
+      "mode": "OBJECT",
+      "prepared_faces": null,
+      "vertices": 258,
+      "faces": 257,
+      "roles": {
+        "grass": 56,
+        "floor": 36,
+        "rock": 149,
+        "paving": 16
+      }
+    },
+    {
+      "lighting": {
+        "rays": 32,
+        "distance": 2,
+        "AO": 0.45,
+        "sky": 0.2,
+        "exposure": 1.1,
+        "multiply": false
+      },
+      "stored_tint_min": 0.3643346428871155,
+      "stored_tint_max": 0.550000011920929
+    },
+    {
+      "checkpoint": "04-tint-gentle.blend",
+      "mode": "OBJECT",
+      "prepared_faces": null,
+      "vertices": 258,
+      "faces": 257,
+      "roles": {
+        "grass": 56,
+        "floor": 36,
+        "rock": 149,
+        "paving": 16
+      }
+    },
+    {
+      "lighting": {
+        "rays": 32,
+        "distance": 2,
+        "AO": 0.85,
+        "sky": 0.35,
+        "exposure": 1,
+        "multiply": false
+      },
+      "stored_tint_min": 0.21448098123073578,
+      "stored_tint_max": 0.5
+    },
+    {
+      "checkpoint": "05-tint-strong-comparison.blend",
+      "mode": "OBJECT",
+      "prepared_faces": null,
+      "vertices": 258,
+      "faces": 257,
+      "roles": {
+        "grass": 56,
+        "floor": 36,
+        "rock": 149,
+        "paving": 16
+      }
+    },
+    {
+      "lighting": {
+        "rays": 32,
+        "distance": 2,
+        "AO": 0.45,
+        "sky": 0.2,
+        "exposure": 1.1,
+        "multiply": false
+      },
+      "stored_tint_min": 0.3643346428871155,
+      "stored_tint_max": 0.550000011920929
+    },
+    {
+      "checkpoint": "06-finished-materials-lighting.blend",
+      "mode": "OBJECT",
+      "prepared_faces": null,
+      "vertices": 258,
+      "faces": 257,
+      "roles": {
+        "grass": 56,
+        "floor": 36,
+        "rock": 149,
+        "paving": 16
+      }
+    }
+  ]
+}

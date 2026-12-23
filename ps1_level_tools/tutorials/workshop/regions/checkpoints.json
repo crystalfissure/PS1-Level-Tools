@@ -1,0 +1,50 @@
+[
+  {
+    "file": "01_land_ready.blend",
+    "next_step": "Both Land curves are selected; the inner Land is one tile higher. Run Build Ground.",
+    "mode": "OBJECT",
+    "active": "Inner Land",
+    "selected": [
+      "Outer Land",
+      "Inner Land"
+    ]
+  },
+  {
+    "file": "02_land_built.blend",
+    "next_step": "The raised terrace is built. Ground is selected; the recorded source curves are hidden. Inspect the transition and save.",
+    "mode": "OBJECT",
+    "active": "Ground",
+    "selected": [
+      "Ground"
+    ]
+  },
+  {
+    "file": "03_hole_ready.blend",
+    "next_step": "The outer Land and inner Hole curves are selected. Run Build Ground and inspect the empty central floor region.",
+    "mode": "OBJECT",
+    "active": "Inner Hole",
+    "selected": [
+      "Outer Land",
+      "Inner Hole"
+    ]
+  },
+  {
+    "file": "04_water_ready.blend",
+    "next_step": "The inner Water curve is one tile below the outer Land. Both are selected. Run Build Ground.",
+    "mode": "OBJECT",
+    "active": "Inner Water",
+    "selected": [
+      "Outer Land",
+      "Inner Water"
+    ]
+  },
+  {
+    "file": "05_water_built.blend",
+    "next_step": "The ground basin and its separate Water surface exist. Inspect both; keep the source curves for later rebuilding.",
+    "mode": "OBJECT",
+    "active": "Ground",
+    "selected": [
+      "Ground"
+    ]
+  }
+]

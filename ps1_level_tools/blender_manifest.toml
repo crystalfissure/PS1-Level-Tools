@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+
+id = "ps1_level_tools"
+version = "3.0.0"
+name = "PS1 Level Tools"
+tagline = "PS1-style level building with live nodes, terrain and props"
+maintainer = "PS1 Level Tools contributors"
+type = "add-on"
+
+
+tags = ["Mesh", "Modeling", "UV"]
+
+blender_version_min = "5.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Import meshes, use live asset libraries and export level files"

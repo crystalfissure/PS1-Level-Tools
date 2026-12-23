@@ -1,0 +1,32 @@
+[
+  {
+    "file": "01-two-ledges.blend",
+    "lesson": "Smart Build: let the selection choose the builder",
+    "next_step": "The facing edges of both ledges are selected. Run Smart Build and choose Stairs (marked with a star).",
+    "mode": "EDIT_MESH",
+    "active": "Two Ledges",
+    "select_mode": [
+      "EDGE"
+    ]
+  },
+  {
+    "file": "02-floor-patch.blend",
+    "lesson": "Smart Build: let the selection choose the builder",
+    "next_step": "Four floor faces in the middle are selected. Run Smart Build and choose Raise Terrace.",
+    "mode": "EDIT_MESH",
+    "active": "Grass Floor",
+    "select_mode": [
+      "FACE"
+    ]
+  },
+  {
+    "file": "03-ground-hole.blend",
+    "lesson": "Smart Build: let the selection choose the builder",
+    "next_step": "The edge loop round the hole is selected. Run Smart Build and choose Quad Fill.",
+    "mode": "EDIT_MESH",
+    "active": "Floor with Hole",
+    "select_mode": [
+      "EDGE"
+    ]
+  }
+]

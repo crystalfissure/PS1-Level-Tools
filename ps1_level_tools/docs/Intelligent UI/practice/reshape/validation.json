@@ -1,0 +1,36 @@
+{
+  "blender": "4.4.0",
+  "tile_size": 2.048,
+  "checks": [
+    {
+      "file": "01-path-over-ground.blend",
+      "operator": "ps1.vertex_drop_surface",
+      "settings": {
+        "offset": 0.05
+      },
+      "result": [
+        "FINISHED"
+      ],
+      "moved": 16,
+      "max_error": 4.8827171326149e-06,
+      "passed": true
+    },
+    {
+      "file": "02-slope-patch.blend",
+      "operator": "ps1.vertex_heights",
+      "settings": {
+        "mode": "SLOPE",
+        "heading": "X+",
+        "slope_by": "RISE",
+        "rise": 1.0,
+        "pivot": "LOW_END"
+      },
+      "result": [
+        "FINISHED"
+      ],
+      "moved": 35,
+      "max_error": 2.2951761913247992e-07,
+      "passed": true
+    }
+  ]
+}

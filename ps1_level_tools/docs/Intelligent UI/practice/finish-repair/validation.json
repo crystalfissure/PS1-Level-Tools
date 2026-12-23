@@ -1,0 +1,51 @@
+[
+  {
+    "lesson": "bake-live-curve",
+    "faces": 142,
+    "source_hidden": true,
+    "uv": true,
+    "tint": true,
+    "passed": true
+  },
+  {
+    "lesson": "cap-openings",
+    "faces_after": 32,
+    "open_underside_edges": 16,
+    "ngons": 0,
+    "passed": true
+  },
+  {
+    "lesson": "weld-and-cleanup",
+    "welded_shared_edges": 1,
+    "settings_restored": true,
+    "passed": true
+  },
+  {
+    "lesson": "weld-and-cleanup",
+    "loose_before": 3,
+    "loose_after": 0,
+    "shared_seam": true,
+    "passed": true
+  },
+  {
+    "checkpoint": "01-live-wall",
+    "mode": "OBJECT",
+    "active": "Wall Spline",
+    "selected_vertices": null,
+    "passed": true
+  },
+  {
+    "checkpoint": "03-open-top",
+    "mode": "OBJECT",
+    "active": "Open courtyard block",
+    "selected_vertices": null,
+    "passed": true
+  },
+  {
+    "checkpoint": "05-gap-and-debris",
+    "mode": "EDIT_MESH",
+    "active": "Floor seam and loose bits",
+    "selected_vertices": 2,
+    "passed": true
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "file": "01_path_ready.blend",
+    "next_step": "The graded path is selected. Run Path Shoulders / Banks: Both Sides, Width per Side 0.75, Outer Rise 0, Width Divisions 1, Grass, Longer Direction."
+  },
+  {
+    "file": "02_flat_verges.blend",
+    "next_step": "Flat grass shoulders are selected. To add banks outside these, press A in Face Select to select the whole path and both shoulders, then run Path Shoulders / Banks: Both Sides, Width 1.25, Outer Rise -0.75, Width Divisions 2, Rock."
+  },
+  {
+    "file": "03_banks_ready.blend",
+    "next_step": "The path AND both flat shoulders are selected as one regular strip. Run Path Shoulders / Banks: Both Sides, Width per Side 1.25, Outer Rise -0.75, Width Divisions 2, Rock, Longer Direction."
+  },
+  {
+    "file": "04_finished.blend",
+    "next_step": "Rock banks are selected. The paved path and flat grass shoulders are unchanged. Orbit to inspect the joins and open outer edges. Save your own copy. Use existing bridge/fill tools for terrain connections after inspecting the surrounding level."
+  }
+]

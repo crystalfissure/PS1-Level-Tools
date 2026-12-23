@@ -1,0 +1,18 @@
+[
+  {
+    "file": "01_narrow_path.blend",
+    "next_step": "The path surface is selected. Run Widen / Narrow Path: Set Width, 3 tiles, Blend at Ends 2 tiles."
+  },
+  {
+    "file": "02_clearance.blend",
+    "next_step": "Run Check Route Clearance: Minimum Width 2, Maximum Slope 35 degrees, Headroom 2, Sample Spacing 0.5."
+  },
+  {
+    "file": "03_findings.blend",
+    "next_step": "The low-headroom faces are selected. The overhang is low. Undo restores the full route selection; adjust the geometry and check again."
+  },
+  {
+    "file": "04_cave_selection.blend",
+    "next_step": "The cave is isolated: the path is hidden. Try Floor, Walls and Ceiling under Select & check caves / paths. Alt+H reveals the path again."
+  }
+]

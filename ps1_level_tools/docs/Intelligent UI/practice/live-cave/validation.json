@@ -1,0 +1,8 @@
+{
+  "blender": "5.2.3 LTS",
+  "asset": "live_cave",
+  "spine_points": 4,
+  "point_width_tiles": 4,
+  "point_height_tiles": 2.5,
+  "branch_splines": 1
+}

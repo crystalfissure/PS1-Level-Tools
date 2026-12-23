@@ -1,0 +1,145 @@
+{
+  "blender": "4.4.0",
+  "tile_size": 2.048,
+  "checkpoints": [
+    {
+      "checkpoint": "01-floor-edge.blend",
+      "mode": "EDIT_MESH",
+      "active": "Growing terrace",
+      "selected": [
+        "Growing terrace"
+      ],
+      "select_mode": [
+        false,
+        true,
+        false
+      ],
+      "vertices": 105,
+      "faces": 126,
+      "selected_edges": 6,
+      "selected_faces": 0,
+      "check": {
+        "faces": 126,
+        "quads": 30,
+        "triangles": 96,
+        "open_edges": 50
+      }
+    },
+    {
+      "checkpoint": "02-far-edge.blend",
+      "mode": "EDIT_MESH",
+      "active": "Growing terrace",
+      "selected": [
+        "Growing terrace"
+      ],
+      "select_mode": [
+        false,
+        true,
+        false
+      ],
+      "vertices": 126,
+      "faces": 144,
+      "selected_edges": 6,
+      "selected_faces": 0,
+      "check": {
+        "faces": 144,
+        "quads": 48,
+        "triangles": 96,
+        "open_edges": 56
+      }
+    },
+    {
+      "checkpoint": "03-landing-faces.blend",
+      "mode": "EDIT_MESH",
+      "active": "Growing terrace",
+      "selected": [
+        "Growing terrace"
+      ],
+      "select_mode": [
+        false,
+        false,
+        true
+      ],
+      "vertices": 191,
+      "faces": 200,
+      "selected_edges": 158,
+      "selected_faces": 96,
+      "check": {
+        "faces": 200,
+        "quads": 104,
+        "triangles": 96,
+        "open_edges": 74
+      },
+      "far_edge_y": -9.327
+    },
+    {
+      "checkpoint": "04-stitch-runs.blend",
+      "mode": "EDIT_MESH",
+      "active": "Growing terrace",
+      "selected": [
+        "Growing terrace"
+      ],
+      "select_mode": [
+        false,
+        true,
+        false
+      ],
+      "vertices": 148,
+      "faces": 116,
+      "selected_edges": 10,
+      "selected_faces": 0,
+      "check": {
+        "faces": 116,
+        "quads": 116,
+        "triangles": 0,
+        "open_edges": 60
+      },
+      "triangles_to_quads": {
+        "faces": 152,
+        "quads": 152,
+        "triangles": 0,
+        "open_edges": 74
+      }
+    },
+    {
+      "checkpoint": "05-stray-loop.blend",
+      "mode": "EDIT_MESH",
+      "active": "Growing terrace",
+      "selected": [
+        "Growing terrace"
+      ],
+      "select_mode": [
+        false,
+        true,
+        false
+      ],
+      "vertices": 148,
+      "faces": 122,
+      "selected_edges": 6,
+      "selected_faces": 0,
+      "check": {
+        "faces": 122,
+        "quads": 120,
+        "triangles": 2,
+        "open_edges": 52
+      }
+    },
+    {
+      "checkpoint": "06-finished.blend",
+      "mode": "OBJECT",
+      "active": "Growing terrace",
+      "selected": [
+        "Growing terrace"
+      ],
+      "vertices": 141,
+      "faces": 116,
+      "components": 1,
+      "check": {
+        "faces": 116,
+        "quads": 114,
+        "triangles": 2,
+        "open_edges": 50
+      }
+    }
+  ]
+}

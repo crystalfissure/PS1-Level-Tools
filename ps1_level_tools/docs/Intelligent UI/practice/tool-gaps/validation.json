@@ -1,0 +1,49 @@
+[
+  {
+    "lesson": "seat-on-wall",
+    "selected_edges": 1,
+    "faces_after": 13,
+    "passed": true
+  },
+  {
+    "lesson": "live-drop-cave",
+    "selected_faces": 4,
+    "ground_faces_after": 276,
+    "passed": true
+  },
+  {
+    "lesson": "live-drop-cave",
+    "alternative": "Stone Hill Well",
+    "passed": true
+  },
+  {
+    "lesson": "tidy-curve",
+    "points_before": 9,
+    "points_after": 5,
+    "original_hidden": true,
+    "passed": true
+  },
+  {
+    "checkpoint": "01-seat-on-wall",
+    "select_mode": "EDGE",
+    "selected": 1,
+    "passed": true
+  },
+  {
+    "checkpoint": "03-drop-cave-ground",
+    "select_mode": "FACE",
+    "selected": 4,
+    "passed": true
+  },
+  {
+    "checkpoint": "06-untidy-curve",
+    "mode": "OBJECT",
+    "points": 9,
+    "passed": true
+  },
+  {
+    "lesson": "tidy-curve",
+    "alternative": "Heights Keep",
+    "passed": true
+  }
+]

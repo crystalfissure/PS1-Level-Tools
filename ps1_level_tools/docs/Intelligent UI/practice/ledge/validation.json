@@ -1,0 +1,111 @@
+{
+  "blender": "5.2.3 LTS",
+  "tile_size": 2.048,
+  "checkpoints": [
+    {
+      "checkpoint": "01-battlement-edges.blend",
+      "mode": "EDIT_MESH",
+      "active": "Ledge over a courtyard",
+      "select_mode": [
+        false,
+        true,
+        false
+      ],
+      "vertices": 386,
+      "faces": 352,
+      "selected_edges": 9,
+      "selected_faces": 0,
+      "check": {
+        "faces": 352,
+        "quads": 352,
+        "triangles": 0,
+        "open_edges": 66
+      }
+    },
+    {
+      "checkpoint": "02-live-battlement.blend",
+      "mode": "OBJECT",
+      "active": "Ledge over a courtyard Battlement",
+      "arrows": [
+        "height",
+        "merlon",
+        "thickness",
+        "end"
+      ]
+    },
+    {
+      "checkpoint": "03-stepped-wall-edges.blend",
+      "mode": "EDIT_MESH",
+      "active": "Ledge over a courtyard",
+      "select_mode": [
+        false,
+        true,
+        false
+      ],
+      "vertices": 428,
+      "faces": 403,
+      "selected_edges": 5,
+      "selected_faces": 0,
+      "check": {
+        "faces": 403,
+        "quads": 385,
+        "triangles": 18,
+        "open_edges": 66
+      }
+    },
+    {
+      "checkpoint": "04-fence-edges.blend",
+      "mode": "EDIT_MESH",
+      "active": "Ledge over a courtyard",
+      "select_mode": [
+        false,
+        true,
+        false
+      ],
+      "vertices": 438,
+      "faces": 412,
+      "selected_edges": 11,
+      "selected_faces": 0,
+      "check": {
+        "faces": 412,
+        "quads": 390,
+        "triangles": 22,
+        "open_edges": 72
+      }
+    },
+    {
+      "checkpoint": "05-cave-faces.blend",
+      "mode": "EDIT_MESH",
+      "active": "Ledge over a courtyard",
+      "select_mode": [
+        false,
+        false,
+        true
+      ],
+      "vertices": 598,
+      "faces": 558,
+      "selected_edges": 12,
+      "selected_faces": 4,
+      "check": {
+        "faces": 558,
+        "quads": 473,
+        "triangles": 85,
+        "open_edges": 163
+      }
+    },
+    {
+      "checkpoint": "06-finished.blend",
+      "mode": "OBJECT",
+      "active": "Ledge over a courtyard",
+      "vertices": 726,
+      "faces": 698,
+      "components": 11,
+      "check": {
+        "faces": 698,
+        "quads": 589,
+        "triangles": 109,
+        "open_edges": 163
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "blender": "4.4.3",
+  "checks": [
+    {
+      "file": "01-uv-before-width.blend",
+      "mode": "EDIT_MESH",
+      "selected_faces": 16
+    },
+    {
+      "file": "02-uv-stretched.blend",
+      "mode": "EDIT_MESH",
+      "selected_faces": 16
+    },
+    {
+      "uv_fix": {
+        "central_world_width_tiles": 1.500000013038516,
+        "central_uv_width": 1.5,
+        "other_faces_uvs_preserved": true
+      }
+    },
+    {
+      "file": "03-uv-repaired.blend",
+      "mode": "EDIT_MESH",
+      "selected_faces": 16
+    },
+    {
+      "file": "04-uv-repaired-lit.blend",
+      "mode": "OBJECT",
+      "selected_faces": null
+    },
+    {
+      "file": "05-ceiling-facing-wrong.blend",
+      "mode": "EDIT_MESH",
+      "selected_faces": 77
+    },
+    {
+      "file": "06-ceiling-facing-correct.blend",
+      "mode": "EDIT_MESH",
+      "selected_faces": 77
+    },
+    {
+      "normal_fix": {
+        "ceiling_faces": 77,
+        "positions_preserved": true,
+        "roles_preserved": true,
+        "diagnostic_blue": "camera sees front side",
+        "diagnostic_red": "camera sees back side"
+      }
+    }
+  ]
+}

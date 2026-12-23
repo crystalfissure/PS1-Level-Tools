@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PS1 Level Tools · Level and scale checks</title>
+<link rel="stylesheet" href="theme.css"><style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--page-background);color:var(--ink);font:1.05rem/1.55 var(--font-text)}main{max-width:1160px;margin:auto;padding:20px clamp(16px,4vw,48px)}
+header,footer,.bar,.controls{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header a:first-child{margin-right:auto;font:bold 1.2rem var(--font-heading);text-decoration:none}a{color:var(--accent);text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}
+h1,h2,h3{font-family:var(--font-heading);font-weight:700;letter-spacing:-.025em;line-height:1.12;margin:0 0 .45em;text-wrap:balance}h1{font-size:clamp(2.4rem,4.4vw,4rem)}h2{font-size:1.9rem;margin:1.2em 0 .45em}h3{font-size:1.2rem}p{margin:0 0 .8em;max-width:71ch}
+.hero{display:grid;grid-template-columns:1fr 42%;align-items:center;gap:3%;border-top:1px solid var(--line);margin-top:20px;padding:2rem 0 1rem}
+.hero img{display:block;width:100%;height:auto;border-radius:var(--radius)}.hero p{color:var(--muted);margin:0}
+.eyebrow{font:700 .81rem/1.4 var(--font-heading);text-transform:uppercase;letter-spacing:.095em;color:var(--accent);margin-bottom:.8rem}
+.bar{background:var(--purple-soft);padding:14px 20px;margin-top:14px;border-radius:var(--radius)}
+article{display:grid;grid-template-columns:1fr 2fr;gap:12px 24px;border-top:1px solid var(--line);padding:19px 0}
+article a{display:block;font-size:.95rem;margin:.22em 0}article small{display:block;color:var(--muted);font-size:.88rem;margin:.4em 0}
+article p b{color:var(--accent)}.controls{justify-content:flex-start}button,select,input{font:inherit;color:var(--ink);padding:.4rem .8rem;border:1px solid var(--line);background:var(--paper);border-radius:var(--radius);font-size:.95rem;max-width:100%}select,button{cursor:pointer}
+input{min-width:0;flex:1 1 220px}article[data-result="Pass"] select{background:var(--purple-soft)}article[data-result="Issue"] select{background:var(--orange-soft)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}aside{font-size:.95rem;margin:12px 0 20px;padding:4px 0 4px 12px;border-left:var(--stripe) solid var(--yellow)}
+footer{padding:20px 0;border-top:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:6px 20px;margin:14px 0}h2,section{scroll-margin-top:16px}
+@media(max-width:710px){article,.hero{grid-template-columns:1fr}article a{display:inline-block;margin-right:15px}}
+@media print{button,header,footer,.hero img{display:none}.hero{display:block}article{break-inside:avoid}}
+#scale{border-top:1px solid var(--line);margin:1rem 0 2rem}#scale h3{margin-top:1.4rem}
+.ratios{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr));margin:1.2rem 0}
+.ratios>div{padding:16px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);text-align:center}.ratios strong,.ratios small{display:block}
+.ruler{position:relative;width:min(100%,180px);aspect-ratio:1;margin:14px auto;border:1px solid var(--muted);background:repeating-linear-gradient(0deg,transparent 0 calc(25% - 1px),var(--line) calc(25% - 1px) 25%),repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),var(--line) calc(25% - 1px) 25%)}
+.ruler:before,.ruler:after{content:"";position:absolute;bottom:25%}.ruler:before{width:var(--body);aspect-ratio:1;left:22%;background:var(--purple);border-radius:50%}.ruler:after{width:10%;left:68%;height:var(--idle);background:var(--orange)}
+#scale fieldset{border:1px solid var(--line);border-radius:var(--radius);display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:18px 0;min-width:0}#scale select,#scale input{display:block;margin-top:4px;width:100%}#scale label{min-width:0}#scale output{font-weight:bold;color:var(--accent);max-width:100%;overflow-wrap:anywhere}
+</style><script src="theme.js" defer></script></head>
+<body><main>
+<header><a href="Intelligent%20UI/index.html">◇ PS1 Workshop</a><a href="TOOL_GUIDE.html">Tool Guide</a><button type="button" id="theme">Dark theme</button></header>
+<div class="hero"><div><p class="eyebrow">PS1 Level Tools &nbsp; / &nbsp; Checklist</p><h1>Level and scale checks</h1><p>Check a known tile, test a working copy and walk your routes. Open the practice files in Blender 5.2 or newer. Use Save As before editing and keep textures with the level.</p></div>
+<img src="images/ridge-landing-court.webp" alt="Ridge Landing with the gallery on the left and the arched lookout on the right"></div>
+<nav aria-label="Go to a check"><a href="#scale">Tile size and player scale</a><a href="#blender">Blender files</a><a href="#routes">Controller and camera</a><a href="#export">Land and water</a></nav>
+<div class="bar"><strong id="count" role="status">Manual checks</strong><button id="save" type="button" hidden>Download notes</button></div>
+<aside id="storage">Open downloaded .blend files in Blender. With JavaScript off, record the results separately.</aside>
+<h2 id="blender">Check the Blender files</h2>
+<article><div><h3>01 · Upgrade a working level</h3><small>Use a copy of an earlier project</small><a href="Intelligent%20UI/practice/stair-collision/02-walk.blend">Ramp reference</a></div>
+<div><p>Compare a customised node group, a ramp and a painted surface with the old version. Move one guide point, undo, save the copy and reopen it.</p><p><b>Pass</b> — The custom nodes remain. Undo restores the shape. The ramp, atlas tiles and Tint match the original after reopening.</p></div></article>
+<article><div><h3>02 · Fit a hillside room</h3><a href="Intelligent%20UI/practice/room-margin/01-slope.blend">01 · Hillside</a><a href="Intelligent%20UI/practice/room-margin/03-guide.blend">03 · Fitted house</a></div>
+<div><p>In 01 run Prepare Room Floor with Skin Margin 1 and Level Interior on. In 03 try Roof Overhang 0.02 tile, then check the live guide before baking.</p><p><b>Pass</b> — The centre has 64 selected faces. The outer boundary stays fixed. The roof has no T-junction at the rim. A tight rim may sit flush.</p></div></article>
+<article><div><h3>03 · Find the low gate</h3><a href="Intelligent%20UI/practice/low-gate/01-low.blend">01 · Low opening</a><a href="Intelligent%20UI/practice/low-gate/02-raised.blend">02 · Raised opening</a></div>
+<div><p>Run Check Route Clearance on the selected line with Include Nearby Objects and Select Problems on. Use width 2, slope 35°, headroom 2 and spacing 0.25. Repeat at width 1 using F9.</p><p><b>Pass</b> — Two edges are flagged under the low arch. The raised gate passes with all ten edges still selected.</p></div></article>
+<h2 id="routes">Check the routes with the game controller</h2>
+<p>Use the linked Blender scenes as route references. For in-game checks, use your own test maps and record the player and scale you chose. Travel out and back, then stop and rotate the camera at each turn. Leave untested routes pending.</p>
+<article><div><h3>04 · High Pass</h3><a href="Intelligent%20UI/practice/high-pass/01-high-pass.blend">01 · Outward route</a><a href="Intelligent%20UI/practice/high-pass/02-return.blend">02 · Return route</a></div>
+<div><p>Go through the cave, up the gallery ramp and across the bridge. Climb both tower ramps and return.</p><p><b>Pass</b> — Both landings can be crossed without a jump. The camera clears the cave ceiling and both tower turns.</p></div></article>
+<article><div><h3>05 · Harbour Court</h3><a href="Intelligent%20UI/practice/harbour-court/04-walk.blend">04 · Collision ramp</a><small>Use 03 in the land and water check for the visible surfaces.</small></div>
+<div><p>Follow the approach through the court. Try both sides of the steps and turn under the arcade.</p><p><b>Pass</b> — No catches on the risers, no drop through the joins and no camera clipping through the arches.</p></div></article>
+<article><div><h3>06 · Ridge Landing</h3><small>Includes the Wide Turns revision</small><a href="Intelligent%20UI/practice/ridge-landing/05-walk.blend">05 · Both approaches</a><a href="Intelligent%20UI/practice/ridge-landing/04-live.blend">04 · Editable bridge</a></div>
+<div><p>Cross the tilted bank and take the left turn inside the gallery. Come back and follow the right branch to the lookout. Compare with the 1.5-tile static check.</p><p><b>Pass</b> — The player crosses the first bridge row and the inner turn without a snag. The camera stays outside the gallery wall.</p></div></article>
+<h2 id="export">Compare land and water in Unreal</h2>
+<article><div><h3>07 · Land and water</h3><a href="Intelligent%20UI/practice/harbour-court/03-export.blend">03 · Selected surfaces</a><a href="Intelligent%20UI/index.html#uv-precision">UV precision guide</a></div>
+<div><p>Use Current Port with Match Game Tile on and import at scale 1. Verify a known four-tile span measures 999.424 cm. For other targets see the comparison below. In a test project, compare the two selected meshes with their imported copies. Inspect a distant atlas seam, the water boundary and collision at the steps. Try Use Full Precision UVs where Check Export Selection warns.</p><p><b>Pass</b> — The atlas and vertex colours line up. The water stays separate. Collision and camera clearance agree with the intended route.</p></div></article>
+<section id="scale" aria-labelledby="scale-title">
+<h2 id="scale-title">Check a four-tile span</h2>
+<p>Open <b>PS1 Tools → Level Units</b>. Match the top menu to the size of a known edge in world space. Changing the preset leaves existing objects where they are.</p>
+<h3 id="native">Original coordinates and OpenPete</h3>
+<p>Leave a Source level at 1×. Four tiles span <b>8.192 Blender units</b>. <b>Export Raw OBJ</b> converts them to <b>8192 native units</b>. Choose Z-up for Blender axes. Keep the next step at 1× if it expects native coordinates. A playable level needs separate packaging and collision.</p>
+<h3 id="maker">Spyro Maker</h3>
+<p>Start new geometry with the <b>Spyro Maker</b> preset. For an existing 2.048-unit Source level, scale a separate baked copy of the entire layout by <b>1.953125</b> once about the world origin, including object positions. Export GLB with Scene Unit Scale 1. Import at native size and check four tiles measure <b>16 Maker units</b>.</p>
+<h3 id="unreal">How big is the player in one Unreal tile?</h3>
+<p>Choose <b>Unreal Target</b> separately. Each square represents one tile. The circle shows collision diameter. The vertical mark shows visible idle height.</p>
+<div class="ratios">
+<div><b>Spyro 1 reference</b><div class="ruler" style="--body:34.765625%;--idle:34.277344%"></div><strong>34.77% collision</strong><small>34.28% idle height</small></div>
+<div><b>Current Port</b><div class="ruler" style="--body:38.422%;--idle:37.974%"></div><strong>38.42% collision</strong><small>37.97% idle height</small></div>
+<div><b>S1 Collision Match</b><div class="ruler" style="--body:34.765625%;--idle:34.36%"></div><strong>34.77% collision</strong><small>34.36% idle height</small></div>
+</div>
+<p>The original S1 sphere has a 356-unit radius in a 2048-unit tile. The Unreal example uses a 48 cm radius. <b>Current Port</b> keeps one tile at 249.856 cm. <b>S1 Collision Match</b> increases it to 276.135 cm. Test a separate map first. Unchanged jump and walk speeds cover fewer tiles.</p>
+<p>The original model measured 702 units from bottom to top at the median of 23 idle frames. The Unreal example measured 94.88 cm over 31 frames of a different idle clip. A visual match depends on the mesh and pose. Compare the same animation where possible.</p>
+<fieldset><legend>Calculate a custom Unreal tile</legend>
+<label>Match by <select id="criterion"><option value="radius">Capsule radius</option><option value="height">Median idle height</option></select></label>
+<label>Measurement in cm <input type="number" id="size" min="0.001" max="10000" step="any" value="48"></label>
+<output id="target" aria-live="polite">276.135 cm per tile</output></fieldset>
+<p>Enter the result in <b>Unreal Target → Custom</b>. With a model loaded, Blender shows its idle measurement and height suggestion there. Export with <b>Match Game Tile</b> on, then import at scale 1. Measure a four-tile strip from end to end.</p>
+</section>
+<footer><a href="TOOL_GUIDE.html">Tool Guide</a><a href="BUILDING_GUIDE.html">Illustrated building guide</a></footer>
+</main>
+<script>
+const key='ps1-level-checks-3.0', rows=[...document.querySelectorAll('article')];
+let saved=[],persist=true;
+try{saved=JSON.parse(localStorage.getItem(key)||'[]');if(!Array.isArray(saved))saved=[]}catch{persist=false}
+function values(){return rows.map(el=>({name:el.querySelector('h3').textContent,result:el.querySelector('select').value,note:el.querySelector('input').value}))}
+function refresh(){
+ const v=values(),tally=s=>v.filter(x=>x.result===s).length;
+ document.querySelector('#count').textContent=tally('Pass')+' passed · '+tally('Issue')+' flagged · '+tally('Pending')+' pending';
+ rows.forEach((r,i)=>r.dataset.result=v[i].result);
+ if(persist){try{localStorage.setItem(key,JSON.stringify(v))}catch{persist=false}}
+ document.querySelector('#storage').textContent=(persist?'Results stay in this browser. ':'Storage unavailable. Download your notes before closing. ')+'Only mark checks you have tried. Keep personal details out of notes you plan to share.'
+}
+rows.forEach((el,i)=>{
+ const controls=document.createElement('div'),label=el.querySelector('h3').textContent;
+ controls.className='controls';
+ const select=document.createElement('select');select.setAttribute('aria-label',label+' result');
+ for(const s of ['Pending','Pass','Issue'])select.add(new Option(s,s));
+ const note=document.createElement('input');note.placeholder='Landmark, setting or observation';note.setAttribute('aria-label',label+' notes');
+ if(saved[i]?.name===label){select.value=saved[i].result;if(select.selectedIndex<0)select.selectedIndex=0;note.value=saved[i].note||''}
+ controls.append(select,note);el.lastElementChild.append(controls);controls.addEventListener('input',refresh);
+});
+refresh();
+document.querySelector('#save').hidden=false;
+document.querySelector('#save').onclick=()=>{
+ const text=values().map(v=>v.name+' — '+v.result+'\n'+v.note).join('\n\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));
+ a.download='PS1-level-checks.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+};
+</script><script>
+(()=>{
+const criterion=document.getElementById('criterion'),size=document.getElementById('size'),target=document.getElementById('target');
+function calculate(){
+ const cm=size.valueAsNumber*2048/(criterion.value==='radius'?356:702);
+ target.value=Number.isFinite(cm)&&cm>=1&&cm<=100000&&size.validity.valid
+   ?cm.toFixed(3)+' cm/tile · '+(cm*4/100).toFixed(5)+' m for 4 tiles'
+   :'Enter a positive measurement in the supported range.';
+}
+criterion.addEventListener('change',()=>{size.value=criterion.value==='radius'?'48':'94.88';calculate()});
+size.addEventListener('input',calculate);calculate();
+})();
+</script></body></html>

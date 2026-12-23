@@ -1,0 +1,25 @@
+/* Type sizes for the Workshop and reading edition. The fonts (--font-heading, --font-text) live in ../theme.css. */
+body { font-family: var(--font-text); font-size: 16px; line-height: 1.65; }
+button, input, select, textarea { font-family: var(--font-text); }
+h1, h2, h3, h4, .brand, .lab-heading h3, .quiz h3, .step-content h4, .trouble-item h4 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -.012em;
+}
+.sidebar h1 { font-size: 32px; line-height: 1.1; }
+main > h2 { font-size: 40px; line-height: 1.12; }
+.lead { font-size: 17px; line-height: 1.7; }
+.graphic svg text { font-family: var(--font-text); }
+.step-content p, .step-content li { font-size: 15px; line-height: 1.75; }
+.nav-link, .step-tab { line-height: 1.45; }
+.eyebrow, .takeaway > strong { letter-spacing: .1em; }
+@media(max-width:760px) {
+  .sidebar h1 { font-size: 28px; }
+  main > h2 { font-size: 32px; }
+  .lead { font-size: 16px; }
+}
+@media print {
+  body { font-size: 11pt; }
+  main > h2 { font-size: 26pt; }
+  .lead, .step-content p, .step-content li { font-size: 11pt; }
+}

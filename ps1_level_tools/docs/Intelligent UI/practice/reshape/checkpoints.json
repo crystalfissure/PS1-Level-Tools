@@ -1,0 +1,22 @@
+[
+  {
+    "file": "01-path-over-ground.blend",
+    "lesson": "Level, ramp or step the vertices you selected",
+    "next_step": "The Path Piece is flat, so it floats over the dips and sinks into the bumps of the Bumpy Ground. Every vertex is selected. Run Edit Mode Workshop > Selected vertices > Drop to Surface, then F9: Height Above 0.05 tiles.",
+    "mode": "EDIT_MESH",
+    "active": "Path Piece",
+    "select_mode": [
+      "VERT"
+    ]
+  },
+  {
+    "file": "02-slope-patch.blend",
+    "lesson": "Level, ramp or step the vertices you selected",
+    "next_step": "The 24 faces of the middle patch are selected, and their vertices are bumpy. Run Edit Mode Workshop > Build from faces > Slope Faces, then F9: Rises Toward +X, Slope By Total Rise 1, Keeps Its Height Downhill Edge.",
+    "mode": "EDIT_MESH",
+    "active": "Bumpy Patch",
+    "select_mode": [
+      "FACE"
+    ]
+  }
+]
