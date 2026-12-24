@@ -1,14 +1,8 @@
 # PS1 Level Tools
 
-A Blender extension for making low-poly 3D platformer levels. Draw a cliff edge, cut a tunnel through a hillside or build a gallery above an existing floor. You can still move the path, change the rise of the stairs and widen the doorway while you work out how the level plays.
+A Blender extension for making and editing low-poly 3D platformer levels. Shape existing meshes with PS1-style topology tools, build new geometry from edges and faces, assign atlas textures and paint vertex colours. Use it for anything from cleaning up a single mesh to building an entire level.
 
-| Ground and level plans | Caves and tunnels | Paths and routes |
-|:---:|:---:|:---:|
-| [![Terraced courtyards on a lawn surrounded by water](ps1_level_tools/docs/images/planner-built-courtyards.webp)](docs/BUILDING_GUIDE.md#lay-out-the-ground-and-plan-a-level) | [![A live cave widens in the middle](ps1_level_tools/docs/images/live-cave-wide.webp)](docs/BUILDING_GUIDE.md#shape-live-caves-paths-and-mountains) | [![A path climbs from a canal to an upper court](ps1_level_tools/docs/images/harbour-court-route.webp)](docs/BUILDING_GUIDE.md#fit-routes-to-bends-banks-and-ledges) |
-| **Rooms and houses** | **Walls and arches** | **Landmarks and scenery** |
-| [![Four rooms linked to a central hub](ps1_level_tools/docs/images/room-network-hub.webp)](docs/BUILDING_GUIDE.md#plan-rooms-houses-and-caves) | [![An arched wall follows a corner](ps1_level_tools/docs/images/wall-layout-corner.webp)](docs/BUILDING_GUIDE.md#build-and-revise-walls-on-a-floor-border) | [![A walled court with corner towers](ps1_level_tools/docs/images/live-landmarks-court.webp)](docs/BUILDING_GUIDE.md#tune-live-scenery-before-converting-it) |
-
-[Install](#install) · [Find a tool](#find-a-tool) · [Try a first build](#fit-stairs-to-a-sloping-bank) · [Choose the scale](#choose-the-scale) · [Illustrated guide](docs/BUILDING_GUIDE.md)
+[Install](#install) · [Core modelling tools](#core-modelling-tools) · [Build a level](#build-a-level) · [Find a tool](#find-a-tool) · [Choose the scale](#choose-the-scale) · [Illustrated guide](docs/BUILDING_GUIDE.md)
 
 ## Install
 
@@ -17,6 +11,34 @@ A Blender extension for making low-poly 3D platformer levels. Draw a cliff edge,
 3. In the 3D Viewport, press **N** and open **PS1 Tools → Start Here**. Leave **Atlas Material** blank to build in grey while you work on the layout.
 
 GitHub’s **Download ZIP** button gives you the source files, not the installer.
+
+## Core modelling tools
+
+| Shape edges and corners | Connect and fill geometry | Clean up seams |
+|:---:|:---:|:---:|
+| ![Evenly spaced edges and curved ledges](ps1_level_tools/docs/images/looptools-space-arc.webp) | ![Loft profiles and bridge different widths](ps1_level_tools/docs/images/looptools-loft.webp) | ![Repaired and welded seam](ps1_level_tools/docs/images/finish-repair-seam-welded.webp) |
+
+Most everyday modelling tools work in **Edit Mode**, directly on the vertices, edges or faces you already have.
+
+| Task | Tools |
+|---|---|
+| Edit edges | **Extrude Edges by Tiles**, **Subdivide Edges by Tiles**, **Space Edges Evenly**, **Bend Edge Arc**, **Dissolve Loop Safely** |
+| Work with faces | **Inset by Tiles**, **Triangles to Quads**, **Tidy Quads**, **Quad Fill**, **Match Facing** |
+| Connect parts | **Stitch Edges**, **Bridge between Edges** and **Loft / Bridge Profiles** |
+| Shape surfaces and corners | **Add Area off Edge**, **Chamfer Wall Corner**, **Regular Polygon Loop**, **Flatten Coplanar**, **Level**, **Ramp**, **Slope** and **Steps** |
+| Make natural-looking cliffs | **Rock** and **Relax** |
+| Repair a mesh | **Check Level Mesh**, **Find Unjoined Contacts**, **Weld as You Edit** and **PS1 Cleanup** |
+| Texture and colour | **Atlas & Tint**, tile assignment, **Convert to One Atlas** and **Bake Tint Shading** |
+
+Select the geometry you want to change and use **Shift+Q** for Smart Build, or press **F3** to find a tool by name. The Workshop includes individual exercises for edge spacing, bending, filling, bridging, seam repair and texture assignment. For the full reference, see the [Tool Guide](ps1_level_tools/docs/TOOL_GUIDE.html).
+
+## Build a level
+
+| Ground and level plans | Caves and tunnels | Paths and routes |
+|:---:|:---:|:---:|
+| [![Terraced courtyards on a lawn surrounded by water](ps1_level_tools/docs/images/planner-built-courtyards.webp)](docs/BUILDING_GUIDE.md#lay-out-the-ground-and-plan-a-level) | [![A live cave widens in the middle](ps1_level_tools/docs/images/live-cave-wide.webp)](docs/BUILDING_GUIDE.md#shape-live-caves-paths-and-mountains) | [![A path climbs from a canal to an upper court](ps1_level_tools/docs/images/harbour-court-route.webp)](docs/BUILDING_GUIDE.md#fit-routes-to-bends-banks-and-ledges) |
+| **Rooms and houses** | **Walls and arches** | **Landmarks and scenery** |
+| [![Four rooms linked to a central hub](ps1_level_tools/docs/images/room-network-hub.webp)](docs/BUILDING_GUIDE.md#plan-rooms-houses-and-caves) | [![An arched wall follows a corner](ps1_level_tools/docs/images/wall-layout-corner.webp)](docs/BUILDING_GUIDE.md#build-and-revise-walls-on-a-floor-border) | [![A walled court with corner towers](ps1_level_tools/docs/images/live-landmarks-court.webp)](docs/BUILDING_GUIDE.md#tune-live-scenery-before-converting-it) |
 
 ## Find a tool
 
@@ -38,22 +60,7 @@ Finished setpieces, such as towers, bridges and rock formations, are a separate 
 | Add a second storey | **Upper Levels from Floor** or **Balcony from Wall Faces** | Fit the walk to a selected floor or use a row of wall faces to set the balcony height. |
 | Build along a border | **Wall Bays from Edges**, **Fence** or **Section Loft from Edges** | Place an arch, change one bay or give a ledge a shaped underside. |
 | Place scenery | **Find & Create** | Search for a shape, adjust its proportions and save a variant in **My pieces**. |
-| Texture and light the mesh | **Atlas & Tint** | Assign tiles to grass, walls and paths, then use **Bake Tint Shading** to store light and shade as vertex colours. |
-| Tidy or repair a mesh | **PS1 LoopTools**, **Rock** or **PS1 Cleanup** | Space edges evenly, chamfer a corner, roughen a cliff or weld a seam. |
 | Inspect the route | **Check Level Mesh**, **Spyro Reach** or **Play Test** | Locate bad seams, estimate a jump or check a narrow passage. |
-
-## Fit stairs to a sloping bank
-
-This exercise starts with four edges selected on a cliff. The lower floor slopes across the width of the stairs. The aim is to keep the treads flat while the foot of the stairs meets the bank.
-
-| Start with the cliff edge | Inspect the joined flight |
-|:---:|:---:|
-| ![Four selected rim edges above a sloping floor](ps1_level_tools/docs/images/cliff-landings-01-bank.webp) | ![Flat treads meet the sloped bank at the bottom](ps1_level_tools/docs/images/cliff-landings-03-joined.webp) |
-
-1. Press **F3 → Search PS1 Tutorials** and search for **cliff landing**. Open [01-bank.blend](ps1_level_tools/docs/Intelligent%20UI/practice/cliff-landings/01-bank.blend) from the lesson and use **Save As** to make a working copy.
-2. With the four edges selected, press **F3 → Stairs**. Press **F9**, choose **Stair Flight** and enable **Custom Step Size**.
-3. Set **Rise** to **−2** and **Length** to **4**. Keep **Fit Sloping Ground** on. Orbit the view to check both sides of the landing.
-4. Run **Check Before Baking**. If the join is clear, choose **Bake and Join**, then run **Check Level Mesh** on the bank. If the tool flags a problem, adjust the guide and check again.
 
 ### When to bake
 
